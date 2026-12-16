@@ -27,7 +27,7 @@ My research focuses on developing statistical methodology and theory for problem
 **A Duality of the F Distribution.**
 [[arXiv]](https://arxiv.org/abs/2610.28690)
 
-Peng Ding, Lihua Lei, **Zifeng Zhang**, Wen Zhou (2026).
+Peng Ding, Lihua Lei, **Zifeng Zhang** [ao], Wen Zhou (2026).
 **Two Routes to Validity: Nonstandard Standard Errors Are More Robust Than We Think.**
 [[arXiv]](https://arxiv.org/abs/2612.17969)
 
