@@ -27,9 +27,9 @@ My research focuses on developing statistical methodology and theory for problem
 **A Duality of the F Distribution.**
 [[arXiv]](https://arxiv.org/abs/2610.28690)
 
-**Zifeng Zhang**, Lihua Lei, Peng Ding, and Wen Zhou.
-**Two Routes to Validity: Why Nonstandard Standard Errors Are More Robust Than We Think.**
-*Manuscript available.*
+Peng Ding, Lihua Lei, **Zifeng Zhang**, Wen Zhou (2026).
+**Two Routes to Validity: Nonstandard Standard Errors Are More Robust Than We Think.**
+[[arXiv]](https://arxiv.org/abs/2612.17969)
 
 **Zifeng Zhang**, Fan Yang, Peng Ding, and Wen Zhou.
 **High-Dimensional Mediation with Treatment--Mediator Interactions: Signal-Induced Ill-Conditioning and Inference.**
